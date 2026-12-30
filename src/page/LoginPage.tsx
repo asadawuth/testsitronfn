@@ -281,6 +281,9 @@ const LoginPage = observer(() => {
         <div className="mt-6 text-center text-gray-400 text-sm">
           Movie Management System
         </div>
+        <div className="mt-6 text-center text-gray-400 text-sm">
+          TEST NEW TEXT
+        </div>
       </div>
     </div>
   );
